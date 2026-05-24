@@ -1,18 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Verificador de Clima</title>
 </head>
 <body>
-   <div>
+   <div class="container"></div>
    <h1>🌦️ Verificador de Clima</h1>
-   <input type="text" id="Valparaíso de Goiás" placeholder="Digite uma cidade">
-    <button onclick="buscarClima()">
-     Ver clima
-    </button> 
-    <div id="resultado"></div>
-   </div>
+   <h2>Pesquise a sua cidade e veja como anda o clima!</h2>
+    <!--tipo texto e id pra criar a variável-->
+   <input type="text" id="SearchInput" placeholder="Digite uma cidade">
+   <!--id pra criar a variavel do botão quando for usar a API-->
+   <button id="searchbtn"> Ver clima
+   </button>
+   <p class="temp"></p>
+   <p class="descr"></p>
+   <p class="feels"></p>
+   <p class="wind"></p>
 </body>
 </html>
